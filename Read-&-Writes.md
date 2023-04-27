@@ -30,4 +30,4 @@ Here's a simplified overview of the process:
 
 5. **Displaying the file**: After the file's contents are read and its encoding is detected, the content is displayed in a new editor tab. The file's syntax highlighting, code folding, and other language-specific features are applied based on the detected language, as mentioned in the previous answer.
 
-6. **File system watching**: VSCode also sets up file system watchers to monitor the opened file for any external changes. If the file is modified outside of VSCode, the editor will automatically update the displayed content or prompt the user to reload the file, depending on the user's settings.
+6. **File system watching**: Tonic also sets up file system watchers to monitor the opened file for any external changes. If the file is modified outside of Tonic, the editor will automatically update the displayed content or prompt the user to reload the file, depending on the user's settings.
