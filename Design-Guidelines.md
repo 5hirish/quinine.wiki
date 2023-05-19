@@ -1,4 +1,4 @@
-# Tonic IDE Contributor Design Guidelines
+# Contributor Design Guidelines
 
 At Tonic IDE, we believe in creating a consistent and user-friendly design experience. This document outlines the design principles that should be followed when contributing to the Tonic IDE.
 
@@ -52,3 +52,5 @@ Resources:
 - [Material Design Accessibility](https://material.io/design/usability/accessibility)
 
 By following these guidelines, we ensure a cohesive and user-friendly experience. Contributions that adhere to these design principles are highly valued and appreciated. Thank you for your interest in improving the Tonic IDE.
+
+# Core Design 
