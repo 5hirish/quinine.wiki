@@ -2,7 +2,7 @@ The Language Server Protocol (LSP), which is designed to integrate multiple lang
 
 To run this server and interact with it, we'll be starting the process, listening for JSON-RPC messages on its stdout, and writing JSON-RPC messages to its stdin. Here the client 'Tonic IDE' will be interacting with the server by sending request, notifications and the server will be responding back to the client with appropriate resolution.
 
-* [JSON Remote Procedure Call Specification]https://www.jsonrpc.org/specification
+* [JSON Remote Procedure Call Specification](https://www.jsonrpc.org/specification)
 * [Language Server Protocol Specification](https://microsoft.github.io/language-server-protocol/specifications/lsp/3.17/specification/#languageFeatures)
 * [Dart SDK LSP](https://github.com/dart-lang/sdk/blob/main/pkg/analysis_server/tool/lsp_spec/README.md)
 
